@@ -1,0 +1,213 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2f7d3a"><style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body><!-- GitHub Pages 配信コピー（noindex）。原本: claude.ai artifact 2nowc5iazdc54Hhys67h6r。記録はこの端末のブラウザ内にだけ保存される -->
+<title>安佐北 畑の一歩</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* VOICE everyday、やさしく背中を押す
+   IDEA 畑仕事の札（今日やる1枚だけを手に持つ）
+   PICTURE 区画の絵：草ぼうぼう→刈った→耕した→芽が出た、と進むほど畑が変わる
+   COLOUR 白地、土の茶、葉の緑、完了ボタンだけ朱
+   TYPE Zen Maru Gothic + Zen Kaku Gothic New
+   LAYOUT PC=左に畑の絵・右に今日の1枚／スマホ=絵→1枚→あとの予定 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15130f);--ink:light-dark(#22201b,#eeeae2);--muted:light-dark(#6c665b,#a8a194);
+--line:light-dark(#e4ded3,#35302a);--card:light-dark(#faf7f1,#1e1b16);
+--soil:light-dark(#7a5230,#b9865a);--soil2:light-dark(#9b6c43,#8a6342);--soilbg:light-dark(#efe4d6,#2a2119);
+--leaf:light-dark(#2f7d3a,#7cc48a);--leafbg:light-dark(#e3f1e3,#1d2e20);--weed:light-dark(#5f9a3f,#4f7f37);
+--go:light-dark(#d9482b,#f07457);--gobg:light-dark(#fde9e3,#3a1f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(28px,4.5vw,40px);line-height:1.15;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px}
+.top{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.top{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}}
+.plot{background:var(--soilbg);border-radius:14px;position:relative;min-height:260px;overflow:hidden}
+.plot svg{position:absolute;inset:0;width:100%;height:100%}
+.plotcap{position:absolute;left:14px;bottom:12px;background:var(--bg);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:700}
+.prog{position:absolute;right:14px;top:12px;background:var(--bg);border-radius:999px;padding:3px 12px;font-size:14px;font-variant-numeric:tabular-nums}
+.step{border:2px solid var(--ink);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.lab{font-family:"Zen Maru Gothic";font-weight:700;color:var(--go);font-size:15px}
+.step h2{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(24px,3.4vw,32px);line-height:1.25;margin:0}
+.why{margin:0;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
+.fact b{font-weight:700}
+.howto{margin:0;padding-left:1.3em}
+.howto li{margin-bottom:2px}
+.field{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
+input[type=text],input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+button{font:inherit;cursor:pointer;border-radius:12px;min-height:48px;padding:0 18px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+button.done{background:var(--go);border-color:var(--go);color:#fff;font-family:"Zen Maru Gothic";font-weight:900;font-size:20px;flex:1 1 220px}
+button.done:hover{filter:brightness(1.07)}
+.rest{background:var(--leafbg);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.rest h2{font-family:"Zen Maru Gothic";font-weight:900;font-size:26px;margin:0}
+.cheer{font-family:"Zen Maru Gothic";font-weight:700;color:var(--leaf);min-height:1.6em;margin:0}
+.road{margin-top:40px;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.road{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.month h3{font-family:"Zen Maru Gothic";font-weight:900;font-size:20px;margin:0 0 6px;display:flex;gap:10px;align-items:baseline}
+.month h3 span{font-size:14px;font-weight:500;color:var(--muted)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;border-top:1px solid var(--line);padding:6px 0}
+.row input{width:22px;height:22px;margin:10px 11px;accent-color:var(--leaf)}
+.row .t{padding-top:7px}
+.row .t small{display:block;color:var(--muted);font-size:13px}
+.row.is-done .t{color:var(--muted);text-decoration:line-through}
+.row.is-now .t{font-weight:700}
+.tag{display:inline-block;font-size:12px;border-radius:4px;padding:0 6px;margin-left:6px;background:var(--soilbg);color:var(--soil);text-decoration:none;font-weight:500}
+.tag.opt{background:var(--card);color:var(--muted);border:1px solid var(--line)}
+.foot{margin-top:36px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+.status{font-size:13px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.pop{animation:pop .5s ease}@keyframes pop{0%{transform:scale(.97)}60%{transform:scale(1.02)}100%{transform:scale(1)}}}
+</style>
+
+<div class="wrap">
+  <h1>安佐北 畑の一歩</h1>
+  <p class="sub">今やることは、いつも1つだけ。終わったら朱色のボタンを押す、それだけです。</p>
+
+  <div class="top">
+    <div class="plot" id="plot"><svg id="svg" aria-hidden="true"></svg><span class="prog" id="prog"></span><span class="plotcap" id="plotcap"></span></div>
+    <div id="now"></div>
+  </div>
+
+  <div class="road" id="road"></div>
+
+  <p class="foot">時期は中間地の一般的な目安です。安佐北は冷え込むので、地主さんの「うちではこの頃」を優先してください。石灰・堆肥の量も一般的な目安です。<span class="status" id="status"></span></p>
+</div>
+
+<script>
+{
+const T=[
+{id:"d1",m:12,t:"現地に行く日をカレンダーに書く",why:"日付が決まらないと、ほかの全部が動きません。11月はここで止まりました。",time:"5分",how:["土日の午前を1つ選ぶ","下の欄に日付を入れて、スマホのカレンダーにも書く"],ask:"date",askL:"行く日"},
+{id:"d2",m:12,t:"地主さんに行く日を伝える",why:"ついでに耕耘機を借りられるかも聞きます。",time:"電話5分",how:["「○日に畑を見に行きます」と伝える","「耕耘機、お借りできますか？」と聞く"],ask:"text",askL:"耕耘機の返事メモ"},
+{id:"d3",m:12,t:"持ち物をそろえる",why:"現地で「あれがない」で終わらないように。",time:"買い物30分",how:["軍手・長靴・鎌（または草刈り機）","pH試験紙（ホームセンターで数百円）","目印の棒4本とひも"]},
+{id:"d4",m:12,t:"畑の写真を四隅から撮る",why:"春に見比べると、進んだのがわかります。",time:"10分",how:["四つの角から1枚ずつ","草の高さがわかるよう足元も1枚"]},
+{id:"d5",m:12,t:"使う区画を1つだけ決めて棒を立てる",why:"全部やろうとすると止まります。10m×10mくらいで十分です。",time:"20分",how:["日当たりのいい場所を選ぶ","四隅に棒を立て、ひもで囲う"]},
+{id:"d6",m:12,t:"地主さんに「春に何を植えたいか」聞く",why:"耕作者は地主さん。一緒に決めた方が続きます。",time:"立ち話",how:["ジャガイモを提案してみる","「この辺は何月ごろ植えますか」と時期も聞く"],ask:"text",askL:"地主さんの答え"},
+{id:"d7",m:12,t:"区画の草を刈る",why:"刈った草はその場に置いておけば、そのうち土に戻ります。",time:"半日",how:["地際ぎりぎりで刈る","石や空き缶があれば拾っておく"]},
+{id:"d8",m:12,t:"粗く耕して、冬の寒さに当てる（寒起こし）",why:"土の塊を寒さで割って、虫や雑草の種を減らします。放置畑に効きます。",time:"半日",how:["耕耘機かスコップで深めに起こす","細かくしなくていい。ゴロゴロのままでOK"]},
+{id:"d9",m:12,t:"土のpHを測る",why:"石灰が要るかどうかを決める数字です。",time:"10分",how:["区画の3か所から土をとる","試験紙で測って、数字を下に入れる"],ask:"text",askL:"pHの数字"},
+{id:"x1",m:12,t:"裏山のクヌギ・アベマキに目印をつける",why:"椎茸の自伐50本ぶん。畑に行った日についでに。",time:"30分",how:["切りたい木に目印テープを巻く","太さ（直径10〜15cmくらい）を見る"],tag:"椎茸",opt:1},
+{id:"x2",m:12,t:"玉ねぎ苗を50本だけ植えてみる",why:"店に苗が残っていれば。遅植えなので玉は小さめ。数百円の実験です。",time:"1時間",how:["マルチを張って植える","霜で苗が浮いたら押し戻す"],tag:"やってもいい",opt:1},
+{id:"j1",m:1,t:"ジャガイモの量を決める",why:"最初は種芋1〜2kgで十分。10〜20株くらいです。",time:"10分",how:["品種を1つ選ぶ（キタアカリ・男爵など）","区画のどこに植えるか、紙に描く"],ask:"text",askL:"決めた品種と量"},
+{id:"j2",m:1,t:"石灰が要るか決める",why:"ジャガイモは少し酸性（pH5.0〜6.0）が好き。石灰を入れすぎると、そうか病が出やすくなります。",time:"5分",how:["pHが5.0以上なら、ジャガイモの場所は石灰なしでOK","5.0未満なら苦土石灰を少なめに（1㎡に50gくらい）"]},
+{id:"f1",m:2,t:"堆肥を入れて耕す",why:"植え付けの2〜3週間前に。",time:"半日",how:["完熟堆肥を1㎡に2kgくらい","石灰を使う場合は、その1〜2週間あとに堆肥"]},
+{id:"f2",m:2,t:"種芋を買う",why:"2月下旬にはホームセンターに並びます。",time:"買い物30分",how:["食用の芋ではなく「種芋」を買う","決めた量だけ"]},
+{id:"f3",m:3,t:"大きい種芋を切って乾かす",why:"切り口を2〜3日乾かすと腐りにくくなります。",time:"20分",how:["1片に芽が2〜3個残るように切る","日陰で切り口を乾かす"]},
+{id:"m1",m:3,t:"ジャガイモを植える",why:"畑で最初の作付けです。",time:"半日",how:["深さ10cmの溝に、30cmおきに置く","切り口を下にして土をかける"]},
+{id:"a1",m:4,t:"芽かきと土寄せ",why:"芽を2〜3本に減らすと芋が大きくなります。",time:"1時間",how:["元気な芽を2〜3本残す","株元に土を寄せる"]},
+{id:"a2",m:4,t:"さつまいもの苗を予約する",why:"5月の植え付けに向けて。痩せた土向きで、放置畑の2作目に合います。",time:"10分",how:["ジャガイモと別の区画を空けておく"]},
+{id:"y1",m:5,t:"さつまいもを植える",why:"5月中旬〜6月中旬。",time:"半日",how:["肥料は控えめ（多いとつるばかり茂る）"]},
+{id:"u1",m:6,t:"ジャガイモを掘る",why:"葉が黄色くなったら収穫です。",time:"半日",how:["晴れた日が続いたあとに掘る","地主さんと一緒に"]}
+];
+const MN={12:"12月",1:"1月",2:"2月",3:"3月",4:"4月",5:"5月",6:"6月"};
+const MSUB={12:"現場を使える状態に",1:"春の段取り",2:"土を整える",3:"初めての作付け",4:"育てる",5:"2作目",6:"収穫"};
+const ORDER=[12,1,2,3,4,5,6];
+const startOf=m=>new Date(m===12?2026:2027,m-1,1);
+let S={done:{},vals:{}};
+let db=null,ref=null,saving=Promise.resolve();
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const status=t=>{document.getElementById("status").textContent=t?" "+t:""};
+
+function loadLocal(){try{const s=JSON.parse(localStorage.getItem("hatake-ippo")||"null");if(s&&s.done)S=s}catch(e){}}
+function save(){
+  try{localStorage.setItem("hatake-ippo",JSON.stringify(S))}catch(e){}
+  if(!ref)return;
+  const snap=JSON.parse(JSON.stringify(S));
+  saving=saving.then(()=>ref.set(snap)).then(()=>status("保存しました"),()=>status("保存できませんでした（この端末には残っています）"));
+}
+const mainList=()=>T.filter(x=>!x.opt);
+function nextTask(){return mainList().find(x=>!S.done[x.id])}
+function cnt(){const m=mainList();return [m.filter(x=>S.done[x.id]).length,m.length]}
+
+function stage(){
+  const d=S.done;
+  if(d.u1)return [5,"収穫しました"];
+  if(d.m1)return [4,"ジャガイモが育っています"];
+  if(d.d8)return [3,"耕した。冬の寒さで土が育っています"];
+  if(d.d7)return [2,"草を刈りました"];
+  if(d.d5)return [1,"区画が決まりました"];
+  return [0,"いまは草ぼうぼう"];
+}
+function drawPlot(){
+  const s=document.getElementById("svg"),W=s.clientWidth||400,H=s.clientHeight||260;
+  const [st,cap]=stage();
+  let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  const px=W*.1,py=H*.16,pw=W*.8,ph=H*.68;
+  let g=`<rect x="0" y="0" width="${W}" height="${H}" fill="var(--soilbg)"/>`;
+  g+=`<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="${st>=3?"var(--soil)":"var(--soil2)"}" opacity="${st>=3?1:.35}"/>`;
+  if(st>=3){for(let i=1;i<8;i++){const y=py+ph*i/8;g+=`<path d="M${px+8} ${y} Q ${px+pw/2} ${y-6} ${px+pw-8} ${y}" stroke="var(--soilbg)" stroke-width="3" fill="none" opacity=".55"/>`}}
+  const n=st===0?90:st===1?90:st===2?26:0;
+  for(let i=0;i<n;i++){const x=px+r()*pw,y=py+12+r()*(ph-14),h=(st>=2?5:14)+r()*(st>=2?5:18);
+    g+=`<path d="M${x} ${y} l${-4-r()*3} ${-h} M${x} ${y} l0 ${-h*1.15} M${x} ${y} l${4+r()*3} ${-h}" stroke="var(--weed)" stroke-width="2.2" stroke-linecap="round" fill="none"/>`}
+  if(st>=4){for(let row=1;row<5;row++)for(let c=0;c<7;c++){const x=px+pw*(c+.5)/7,y=py+ph*row/5;
+    g+=`<ellipse cx="${x-6}" cy="${y-8}" rx="7" ry="4" fill="var(--leaf)" transform="rotate(-30 ${x-6} ${y-8})"/><ellipse cx="${x+6}" cy="${y-8}" rx="7" ry="4" fill="var(--leaf)" transform="rotate(30 ${x+6} ${y-8})"/><ellipse cx="${x}" cy="${y-14}" rx="4" ry="7" fill="var(--leaf)"/>`;
+    if(st>=5)g+=`<circle cx="${x+10}" cy="${y+4}" r="6" fill="#d8b36a"/>`}}
+  if(st>=1){[[px,py],[px+pw,py],[px,py+ph],[px+pw,py+ph]].forEach(([x,y])=>{g+=`<rect x="${x-3}" y="${y-22}" width="6" height="26" rx="2" fill="var(--soil)"/><circle cx="${x}" cy="${y-22}" r="5" fill="var(--go)"/>`});
+    g+=`<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="none" stroke="var(--go)" stroke-width="1.5" stroke-dasharray="6 5"/>`}
+  s.innerHTML=g;
+  document.getElementById("plotcap").textContent=cap;
+  const [a,b]=cnt();document.getElementById("prog").textContent=`${a} / ${b} 歩`;
+}
+
+let cheerMsg="";
+function renderNow(){
+  const box=document.getElementById("now"),x=nextTask();
+  if(!x){box.innerHTML=`<div class="rest"><h2>全部終わりました</h2><p>ジャガイモの収穫まで来ました。次の作付けを一緒に考えましょう。</p></div>`;return}
+  const today=new Date();
+  if(startOf(x.m)>today){
+    box.innerHTML=`<div class="rest"><div class="lab">いまはお休みでOK</div><h2>次は${MN[x.m]}：${esc(x.t)}</h2><p>${esc(x.why)}</p><p class="cheer">${esc(cheerMsg)}</p></div>`;return}
+  const v=S.vals[x.id]||"";
+  box.innerHTML=`<div class="step pop">
+    <div class="lab">いまやること（${MN[x.m]}）</div>
+    <h2>${esc(x.t)}</h2>
+    <p class="why">${esc(x.why)}</p>
+    <div class="facts"><span class="fact">かかる時間 <b>${esc(x.time)}</b></span></div>
+    <ol class="howto">${x.how.map(h=>`<li>${esc(h)}</li>`).join("")}</ol>
+    ${x.ask?`<label class="field">${esc(x.askL)}<input id="ask" type="${x.ask}" value="${esc(v)}"></label>`:""}
+    <div class="btns"><button class="done" id="doneBtn" type="button">やった！</button></div>
+    <p class="cheer" id="cheer">${esc(cheerMsg)}</p>
+  </div>`;
+  const ask=document.getElementById("ask");
+  if(ask)ask.addEventListener("change",()=>{S.vals[x.id]=ask.value;save()});
+  document.getElementById("doneBtn").onclick=()=>{
+    if(ask)S.vals[x.id]=ask.value;
+    S.done[x.id]=new Date().toISOString().slice(0,10);
+    const [a,b]=cnt();cheerMsg=a===1?"最初の一歩、出ました。":`いいですね。${a}歩め。`;
+    save();render();
+  };
+}
+function renderRoad(){
+  const nx=nextTask();
+  document.getElementById("road").innerHTML=ORDER.map(m=>{
+    const items=T.filter(x=>x.m===m);
+    return `<div class="month"><h3>${MN[m]}<span>${MSUB[m]}</span></h3>${items.map(x=>{
+      const v=S.vals[x.id];const d=S.done[x.id];
+      return `<label class="row ${d?"is-done":""} ${nx&&nx.id===x.id?"is-now":""}"><input type="checkbox" data-id="${x.id}" ${d?"checked":""}><span class="t">${esc(x.t)}${x.tag?`<span class="tag ${x.opt&&!x.tag.includes("椎茸")?"opt":""}">${esc(x.tag)}</span>`:""}${v?`<small>メモ：${esc(v)}</small>`:""}${d?`<small>${esc(d)} 済み</small>`:""}</span></label>`}).join("")}</div>`}).join("");
+  document.querySelectorAll("#road input[type=checkbox]").forEach(c=>c.onchange=()=>{
+    const id=c.dataset.id;if(c.checked)S.done[id]=new Date().toISOString().slice(0,10);else delete S.done[id];
+    cheerMsg="";save();render();
+  });
+}
+function render(){renderNow();renderRoad();drawPlot()}
+
+loadLocal();render();
+const ro=new ResizeObserver(drawPlot);ro.observe(document.getElementById("plot"));
+
+(async()=>{
+  try{
+    db=await window.claude?.use?.("db");
+    if(!db){status("（記録はこの端末に保存されます）");return}
+    ref=db.doc("plan/state");
+    const timer=setTimeout(()=>status("読み込みに時間がかかっています"),10000);
+    const snap=await ref.get();clearTimeout(timer);
+    if(snap.exists){const d=snap.data();if(d&&d.done){S={done:d.done||{},vals:d.vals||{}};render()}}
+    status("");
+  }catch(e){status("（記録はこの端末に保存されます）")}
+})();
+}
+</script>
+</body></html>
